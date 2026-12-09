@@ -1,23 +1,5 @@
-# simple-raytrace
-A basic ray tracing implementation with shading, shadows, and reflections, based on the raytracer outlined 
-in Chapter 4 of [Fundamentals of Computer Graphics](https://www.amazon.com/Fundamentals-Computer-Graphics-Fourth-Marschner/dp/1482229390/ref=pd_sbs_14_img_0?_encoding=UTF8&psc=1&refRID=GHEARH14T336MV9W8EBW).
-
-![](render.gif)
-
-Runs on Mac OS only for now.
-
-### Example Renderings
-
-#### _Twin Spheres_
-![](renders/spheres.png)
-
-#### _Floating Cube_
-![](renders/cube.png)
-
-#### _The Great Pyramid_
-![](renders/pyramid.png)
-
-### Compiling
+# Old Version
+## Compiling
 [Rake](http://rake.rubyforge.org/) is used to build the program. Assuming you have Ruby and Rake installed:
 ```
 [sinclairtarget 17:04 simple-raytrace]$ rake
@@ -46,5 +28,3 @@ cp assets/skyrim.png assets/skyrim_man.png build/SimpleRaytrace.app/Contents/Res
 
 You can then run the program either by double-clicking on the created app or by using the `run.sh` script provided.
 
-### Changing the Scene
-The scene and the objects in it are hard-coded. See `BuildScene()` in [src/main.c](https://github.com/sinclairtarget/simple-raytrace/blob/master/src/main.c#L89). 
